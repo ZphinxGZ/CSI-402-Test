@@ -1,0 +1,95 @@
+@model StudentApp.Models.ViewModels.UserViewModel
+
+@{
+    Layout = "_TestLayout";
+}
+
+<div class="text-center">
+    <h1>Test Page</h1>
+    <p>Kunakorn 66075070</p>
+</div>
+
+<div class="container mt-2 p-5" style="background-color: rgb(211, 211, 211);">
+    <form method="post">
+
+        <div class="mb-3">
+            <label>Name</label>
+            <input asp-for="Name" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label>Email</label>
+            <input asp-for="Email" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label>Phone</label>
+            <input asp-for="Phone" class="form-control">
+        </div>
+
+        <div class="mb-3">
+            <label>Password</label>
+            <input asp-for="Password" class="form-control">
+        </div>
+
+        <button class="btn btn-primary">Submit</button>
+
+    </form>
+</div>
+
+<div class="container mt-2 p-5" style="background-color: rgb(211, 211, 211);">
+
+    <table class="table table-bordered table-striped">
+
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Password</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var user in Model.Users)
+                {
+                    <tr>
+                        <td>@user.Name</td>
+                        <td>@user.Email</td>
+                        <td>@user.Phone</td>
+                        <td>@user.Password</td>
+                    </tr>
+                }
+        </tbody>
+
+    </table>
+</div>
+
+@* แสดงข้อมูลจาก ViewModel *@
+@* <div class="container mt-2 p-5" style="background-color: rgb(211, 211, 211);">
+    <h3>Name: @Model.Name</h3>
+    <p>Email: @Model.Email</p>
+</div> *@
+
+@* <div class="container mt-2 p-5" style="background-color: rgb(211, 211, 211);">
+    <h3>Name: @ViewBag.Name</h3>
+    <p>Score: @ViewBag.Score</p>
+</div> *@
+
+                @* <div class="card mt-4">
+    <div class="card-body">
+
+        <h5>User Status 
+            <span class="badge bg-success">Active</span>
+        </h5>
+
+        <div class="alert alert-info mt-3">
+            Welcome user!
+        </div>
+
+        <button class="btn btn-primary mt-2">
+            Click me
+        </button>
+
+    </div>
+</div> *@
