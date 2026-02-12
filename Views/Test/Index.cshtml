@@ -11,36 +11,28 @@
 
 <div class="container mt-2 p-5" style="background-color: rgb(211, 211, 211);">
     <form method="post">
-
         <div class="mb-3">
             <label>Name</label>
             <input asp-for="Name" class="form-control">
         </div>
-
         <div class="mb-3">
             <label>Email</label>
             <input asp-for="Email" class="form-control">
         </div>
-
         <div class="mb-3">
             <label>Phone</label>
             <input asp-for="Phone" class="form-control">
         </div>
-
         <div class="mb-3">
             <label>Password</label>
             <input asp-for="Password" class="form-control">
         </div>
-
         <button class="btn btn-primary">Submit</button>
-
     </form>
 </div>
 
 <div class="container mt-2 p-5" style="background-color: rgb(211, 211, 211);">
-
     <table class="table table-bordered table-striped">
-
         <thead class="table-dark">
             <tr>
                 <th>Name</th>
@@ -49,7 +41,6 @@
                 <th>Password</th>
             </tr>
         </thead>
-
         <tbody>
             @foreach (var user in Model.Users)
                 {
@@ -61,7 +52,6 @@
                     </tr>
                 }
         </tbody>
-
     </table>
 </div>
 
